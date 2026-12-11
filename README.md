@@ -129,4 +129,3 @@ If you find this project helpful, please ⭐ star this repository!
 ## 📌 Contributing
 
 👨‍💻 Developer: @mirawu
-📧 Contact: mirawu190@gmail.com
